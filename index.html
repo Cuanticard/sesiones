@@ -1916,5 +1916,29 @@ section[id], #cierre { scroll-margin-top: 92px; }
   }catch(e){}
 })();
 </script>
+<script>
+(function(){try{
+  // Recuerda desde que video llego la visita (30 dias). Sin datos de la persona.
+  var q = new URLSearchParams(location.search).get('utm_campaign');
+  var v = (q || '').replace(/[^\w-]/g,'').slice(0,60);
+  try{
+    if(v) localStorage.setItem('cq_video', v + '|' + Date.now());
+    else{ var g = (localStorage.getItem('cq_video') || '').split('|'); if(Date.now() - g[1] < 2592000000) v = g[0]; }
+  }catch(e){}
+  document.addEventListener('click', function(ev){
+    try{
+      var a = ev.target.closest('a[href]'); if(!a) return;
+      var h = a.getAttribute('href');
+      if(v && !a.getAttribute('data-video') && /wa\.me\/.*[?&]text=[^&]*$/.test(h)){
+        a.setAttribute('href', h + encodeURIComponent(' (video ' + v + ')'));
+        a.setAttribute('data-video', v);
+      }
+      var medio = /mercadopago/.test(h) ? 'mp' : /paypal/.test(h) ? 'paypal' : /wa\.me/.test(h) ? 'wa' : '';
+      if(medio && window.goatcounter && window.goatcounter.count)
+        window.goatcounter.count({path: medio + '-' + (v || 'sin-video'), event: true});
+    }catch(e){}
+  }, true);
+}catch(e){}})();
+</script>
 </body>
 </html>

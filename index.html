@@ -383,7 +383,7 @@ section[id], #cierre { scroll-margin-top: 92px; }
 #anuncio span.anx-on { opacity: 1; }
 #topnav { display: flex; align-items: center; gap: 14px;
   padding: 0 clamp(12px, 3vw, 28px); height: 46px; }
-.tn-marca { display: flex; gap: 4px; flex: 0 0 auto; }
+.tn-marca { display: flex; gap: 4px; flex: 0 0 auto; max-width: 100%; overflow-x: auto; }
 .tn-tab { padding: 6px 13px; border-radius: 999px; text-decoration: none;
   font-size: 11.5px; font-weight: 700; letter-spacing: .14em;
   color: rgba(234,227,210,.75); }
@@ -438,9 +438,21 @@ section[id], #cierre { scroll-margin-top: 92px; }
 
 </style>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "yshup6kf14");</script>
+<style>
+.retrato{position:relative;aspect-ratio:4/5;margin:0;isolation:isolate}
+.retrato>img{position:absolute;inset:0;width:100%;height:100%;z-index:1;filter:drop-shadow(0 14px 22px rgba(0,0,0,.55))}
+.retrato .fondo{position:absolute;left:4%;right:4%;top:13.6%;bottom:0;overflow:hidden;border-radius:3.3% / 2.8%;border:1px solid rgba(60,231,225,.5);box-shadow:0 0 42px rgba(60,231,225,.22);background:radial-gradient(circle at 50% 30%,#005350,#071617 68%)}
+.retrato .fondo::before{content:"";position:absolute;left:-50%;right:-50%;top:-40%;bottom:-10%;background:conic-gradient(from 0deg,transparent 0 62%,rgba(60,231,225,.2) 78%,transparent 90%,rgba(196,122,53,.22) 96%,transparent);animation:retgira 14s linear infinite}
+.retrato .fondo i{position:absolute;left:50%;top:32%;width:62%;aspect-ratio:1;border-radius:50%;border:2px solid rgba(60,231,225,.55);transform:translate(-50%,-50%) scale(.7);opacity:0;animation:retonda 6s ease-out infinite}
+.retrato .fondo i:nth-child(2){animation-delay:2s}.retrato .fondo i:nth-child(3){animation-delay:4s;border-color:rgba(196,122,53,.65)}
+@keyframes retgira{to{transform:rotate(360deg)}}
+@keyframes retonda{15%{opacity:.9}100%{transform:translate(-50%,-50%) scale(1.9);opacity:0}}
+@media(prefers-reduced-motion:reduce){.retrato .fondo::before,.retrato .fondo i{animation:none}.retrato .fondo i:first-child{opacity:.4;transform:translate(-50%,-50%) scale(1.25)}}
+</style>
+<style>.retrato>img{object-fit:cover;border-radius:14px;border:1px solid rgba(60,231,225,.5);box-shadow:0 0 42px rgba(60,231,225,.22);filter:none}</style>
 </head>
 <body style="margin:0;background:#0A0F0F">
-<div id="dc-root"><div id="topbar"><div id="anuncio"><span class="anx anx-on">DESDE CUALQUIER PAÍS · SIN AGUJAS · SIN RADIACIÓN</span><span class="anx">HAGO 15 ANÁLISIS POR SEMANA — EL PAGO CONFIRMA TU LUGAR EN LA FILA</span><span class="anx">INFORME + PLAN + DEVOLUCIÓN: TODO EN UNA SOLA SESIÓN</span></div><nav id="topnav"><span class="tn-marca"><a class="tn-tab tn-activa" href="#top">SESIONES</a><a class="tn-tab" href="https://cuantica-card.com" target="_blank" rel="noopener">TIENDA</a><a class="tn-tab" href="/arma-tu-frasco/">REMEDIOS FRECUENCIADOS</a></span><span class="tn-sep"></span><span id="indice"><a class="ix-chip" href="#que-es">¿Qué es?</a><a class="ix-chip" href="#a-distancia">A distancia</a><a class="ix-chip" href="#distancia">Cómo funciona</a><a class="ix-chip" href="#parasitos">Parásitos y tóxicos</a><a class="ix-chip" href="#paso-a-paso">Paso a paso</a><a class="ix-chip" href="#que-recibis">Qué recibís</a><a class="ix-chip" href="#preguntas">Preguntas</a><a class="ix-chip ix-reservar" href="#cierre">Reservar</a></span></nav></div><div class="sc-host" data-sc-name="Analisis de Biorresonancia a Distancia"><div data-asset-manifest="1" aria-hidden="true" style="display: none;">
+<div id="dc-root"><div id="topbar"><div id="anuncio"><span class="anx anx-on">DESDE CUALQUIER PAÍS · SIN AGUJAS · SIN RADIACIÓN</span><span class="anx">HAGO 15 ANÁLISIS POR SEMANA — EL PAGO CONFIRMA TU LUGAR EN LA FILA</span><span class="anx">INFORME + PLAN + DEVOLUCIÓN: TODO EN UNA SOLA SESIÓN</span></div><nav id="topnav"><span class="tn-marca"><a class="tn-tab tn-activa" href="#top">SESIONES</a><a class="tn-tab" href="https://cuantica-card.com" target="_blank" rel="noopener">TIENDA</a><a class="tn-tab" href="/arma-tu-frasco/">REMEDIOS FRECUENCIADOS</a></span><span class="tn-sep"></span><span id="indice"><a class="ix-chip" href="/equipo/">Tener el equipo</a><a class="ix-chip" href="#que-es">¿Qué es?</a><a class="ix-chip" href="#a-distancia">A distancia</a><a class="ix-chip" href="#distancia">Cómo funciona</a><a class="ix-chip" href="#parasitos">Parásitos y tóxicos</a><a class="ix-chip" href="#paso-a-paso">Paso a paso</a><a class="ix-chip" href="#que-recibis">Qué recibís</a><a class="ix-chip" href="#preguntas">Preguntas</a><a class="ix-chip ix-reservar" href="#cierre">Reservar</a></span></nav></div><div class="sc-host" data-sc-name="Analisis de Biorresonancia a Distancia"><div data-asset-manifest="1" aria-hidden="true" style="display: none;">
   <img decoding="async" loading="lazy" data-path="assets/aw/DNA2.webp" src="assets/DNA2.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/aw/DNA3.webp" src="assets/DNA3.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/aw/Hepatocit.webp" src="assets/Hepatocit.webp" alt="">
@@ -465,7 +477,7 @@ section[id], #cierre { scroll-margin-top: 92px; }
   <img decoding="async" loading="lazy" data-path="assets/eqw/a-nls.webp" src="assets/a-nls.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/eqw/a-oscilador-diag.webp" src="assets/a-oscilador-diag.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/eqw/b-resonador.webp" src="assets/b-resonador.webp" alt="">
-  <img decoding="async" loading="lazy" data-path="assets/eqw/c-hardware.webp" src="assets/c-hardware.webp" alt="">
+  <img decoding="async" loading="lazy" data-path="assets/eqw/c-hardware.webp" src="assets/c-hardware-logo.webp" alt="">
   <img fetchpriority="high" data-path="assets/eqw/hero-full.webp" src="assets/hero-full.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/eqw/mira.webp" src="assets/mira.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/eqw/mk-hex.png" src="assets/mk-hex.png" alt="">
@@ -486,8 +498,8 @@ section[id], #cierre { scroll-margin-top: 92px; }
   <img decoding="async" loading="lazy" data-path="assets/icow/09-desintoxicarte-metales-toxicos.webp" src="assets/09-desintoxicarte-metales-toxicos.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/icow/09b-parasitos.webp" src="assets/09b-parasitos.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/icow/14-dolores-cronicos-migranas-fatiga.webp" src="assets/14-dolores-cronicos-migranas-fatiga.webp" alt="">
-  <img decoding="async" loading="lazy" data-path="assets/jose-v2.webp" src="assets/jose-v2.webp" alt="">
-  <img decoding="async" loading="lazy" data-path="assets/jose-verde.webp" src="assets/jose-verde.webp" alt="">
+  <img decoding="async" loading="lazy" data-path="assets/jose-v2.webp" src="assets/jose-retrato.webp" alt="">
+  <img decoding="async" loading="lazy" data-path="assets/jose-verde.webp" src="assets/jose-recorte.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/rec/1-fitoterapia.webp" src="assets/1-fitoterapia.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/rec/2-homeopatia.webp" src="assets/2-homeopatia.webp" alt="">
   <img decoding="async" loading="lazy" data-path="assets/rec/3-nutraceuticos.webp" src="assets/3-nutraceuticos.webp" alt="">
@@ -682,7 +694,7 @@ section[id], #cierre { scroll-margin-top: 92px; }
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px;">
         
           <figure class="reveal" style="margin: 0px;">
-            <img loading="lazy" decoding="async" src="assets/c-hardware.webp" alt="El equipo de biorresonancia" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; border: 1px solid rgba(60, 231, 225, 0.14);">
+            <img loading="lazy" decoding="async" src="assets/c-hardware-logo.webp" alt="El equipo de biorresonancia" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 14px; border: 1px solid rgba(60, 231, 225, 0.14);">
             <figcaption style="font-family: MuseoModerno, sans-serif; font-weight: 700; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgb(60, 231, 225); margin-top: 14px;"><span class="sc-interp">El equipo de biorresonancia</span></figcaption>
             <p style="font-size: clamp(14px, 1.15vw, 17px); line-height: 1.6; color: rgb(245, 237, 224); opacity: 0.82; margin: 8px 0px 0px;"><span class="sc-interp">El equipo con sus puertos y conectores. Lo que lee y lo que emite pasa por acá.</span></p>
           </figure>
@@ -1345,9 +1357,7 @@ section[id], #cierre { scroll-margin-top: 92px; }
   <section style="border-top: 1px solid rgba(60, 231, 225, 0.12); position: relative; overflow: hidden;">
     <div style="position: absolute; inset: 0px; background: radial-gradient(56% 76% at 22% 50%, rgba(0, 107, 100, 0.24), transparent 70%);"></div>
     <div style="position: relative; max-width: 1180px; margin: 0px auto; padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 64px); display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: clamp(28px, 5vw, 64px); align-items: center;">
-      <figure class="reveal" style="margin: 0px; max-width: 420px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(60, 231, 225, 0.2); box-shadow: rgba(0, 0, 0, 0.55) 0px 24px 70px;">
-        <img loading="lazy" decoding="async" src="assets/jose-verde.webp" alt="José María Basgall" style="display: block; width: 100%; height: auto; aspect-ratio: 900 / 1080; object-fit: cover;">
-      </figure>
+      <figure class="reveal retrato" style="margin: 0px; width: 100%; max-width: 420px;"><div class="fondo"><i></i><i></i><i></i></div><img loading="lazy" decoding="async" src="assets/jose-recorte.webp" alt="José María Basgall" width="1000" height="1250"></figure>
       <div>
         <div style="font-family: MuseoModerno, sans-serif; font-weight: 600; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: rgb(196, 122, 53); margin-bottom: 18px;"><span class="sc-interp">Quién te atiende</span></div>
         <h2 style="font-family: &quot;Cormorant SC&quot;, serif; font-style: italic; font-weight: 500; font-size: clamp(34px, 4.4vw, 64px); line-height: 1.02; margin: 0px 0px 12px; color: rgb(255, 255, 255);"><span class="sc-interp">José María Basgall</span></h2>
@@ -1769,7 +1779,17 @@ section[id], #cierre { scroll-margin-top: 92px; }
     </div>
   </section>
 
-  <section id="cierre" style="position: relative; overflow: hidden; border-top: 1px solid rgba(60, 231, 225, 0.14); scroll-margin-top: 80px;">
+  <section id="tener-el-equipo" style="position:relative;border-top:1px solid rgba(60,231,225,.14);background:#06090a url(equipo/img/portada.webp) center/cover no-repeat">
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,9,10,.94),rgba(6,9,10,.62) 55%,rgba(6,9,10,.1))"></div>
+    <div style="position:relative;max-width:1120px;margin:0 auto;padding:clamp(64px,9vw,120px) clamp(20px,5vw,48px)">
+      <div style="max-width:540px">
+        <h2 style="font-family:'Cormorant SC',serif;font-style:italic;font-weight:500;font-size:clamp(32px,4.2vw,58px);line-height:1.04;margin:0;color:#fff">¿Te gustaría tener esta tecnología en tu consultorio o en tu casa?</h2>
+        <a href="/equipo/" style="display:inline-block;margin-top:28px;background:#3ce7e1;color:#04100f;text-decoration:none;font:600 16px Inter,sans-serif;padding:15px 32px;border-radius:999px">Quiero verlo</a>
+      </div>
+    </div>
+  </section>
+
+<section id="cierre" style="position: relative; overflow: hidden; border-top: 1px solid rgba(60, 231, 225, 0.14); scroll-margin-top: 80px;">
     <div style="position: absolute; inset: 0px; background: radial-gradient(70% 80% at 50% 20%, rgba(0, 107, 100, 0.34), transparent 70%);"></div>
     <div style="position: relative; max-width: 1000px; margin: 0px auto; padding: clamp(64px, 9vw, 130px) clamp(20px, 5vw, 64px); text-align: center;">
       <figure style="margin: 0px auto clamp(36px, 5vw, 56px); max-width: 520px; border-radius: 14px; overflow: hidden; border: 1px solid rgba(60, 231, 225, 0.16);">
@@ -1803,7 +1823,7 @@ section[id], #cierre { scroll-margin-top: 92px; }
   <section id="novedades"><style>#novedades{border-top:1px solid rgba(60,231,225,.12);padding:clamp(48px,8vw,84px) clamp(18px,6vw,64px);background:radial-gradient(ellipse at 50% 0%,rgba(0,60,56,.5),rgba(6,9,9,0) 68%);}.nv-caja{max-width:680px;margin:0 auto;text-align:center;border:1px solid rgba(196,122,53,.38);border-radius:18px;padding:clamp(28px,5vw,46px) clamp(20px,4vw,40px);background:rgba(0,60,56,.18);box-shadow:0 0 44px rgba(0,107,100,.14);}.nv-ojo{font-family:MuseoModerno,Verdana,sans-serif;font-size:11px;font-weight:700;letter-spacing:.24em;color:#C47A35;margin:0 0 14px;}.nv-titulo{font-family:Cormorant,Georgia,serif;font-weight:600;font-size:clamp(26px,4.4vw,38px);line-height:1.15;color:#EAE3D2;margin:0 0 12px;}.nv-texto{font-family:MuseoModerno,Verdana,sans-serif;font-size:14px;line-height:1.75;color:rgba(234,227,210,.78);max-width:52ch;margin:0 auto 26px;}.nv-boton{display:inline-block;font-family:MuseoModerno,Verdana,sans-serif;font-weight:800;font-size:13px;letter-spacing:.1em;color:#0A0F0F;background:#3CE7E1;padding:13px 30px;border-radius:999px;text-decoration:none;}.nv-boton:hover{background:#EAE3D2;color:#0A0F0F;}.nv-form{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;max-width:520px;margin:0 auto;}.nv-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}.nv-form input[type=email]{flex:1 1 220px;min-width:0;font-family:MuseoModerno,Verdana,sans-serif;font-size:14px;color:#EAE3D2;background:rgba(6,9,9,.55);border:1px solid rgba(60,231,225,.35);border-radius:999px;padding:12px 20px;outline:none;}.nv-form input[type=email]::placeholder{color:rgba(234,227,210,.45);}.nv-form input[type=email]:focus{border-color:#3CE7E1;box-shadow:0 0 0 3px rgba(60,231,225,.18);}button.nv-boton{border:0;cursor:pointer;}button.nv-boton:focus-visible{outline:2px solid #EAE3D2;outline-offset:3px;}.nv-como{font-family:MuseoModerno,Verdana,sans-serif;font-size:11.5px;line-height:1.7;color:rgba(234,227,210,.55);margin:16px auto 0;max-width:46ch;}</style><div class="nv-caja"><p class="nv-ojo">LA LISTA DE CUÁNTICA</p><h2 class="nv-titulo">Enterate antes que nadie</h2><p class="nv-texto">Fechas especiales, ofertas para regalar una sesión y los cupos de cada semana.</p><form method="post" action="https://cuantica-card.com/contact#nv" accept-charset="UTF-8" class="nv-form"><input type="hidden" name="form_type" value="customer"><input type="hidden" name="utf8" value="✓"><input type="hidden" name="contact[tags]" value="sesiones,novedades-web"><label for="nv-email" class="nv-label">Tu mail</label><input id="nv-email" type="email" name="contact[email]" required autocomplete="email" placeholder="tu@mail.com"><button type="submit" class="nv-boton">Quiero recibir las novedades</button></form><p class="nv-como">Te escribo sólo cuando hay algo que valga la pena. Te podés dar de baja cuando quieras.</p></div></section><footer style="border-top: 1px solid rgba(60, 231, 225, 0.12); background: rgb(6, 9, 9);">
     <div style="max-width: 1180px; margin: 0px auto; padding: clamp(40px, 5vw, 66px) clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between;">
       <div style="display: flex; align-items: center; gap: clamp(18px, 2.4vw, 28px);">
-        <img loading="lazy" decoding="async" src="assets/jose-v2.webp" alt="José María Basgall" style="width: clamp(96px, 10vw, 124px); height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; border: 1px solid rgba(60, 231, 225, 0.24); box-shadow: rgba(0, 0, 0, 0.5) 0px 10px 34px; display: block;">
+        <img loading="lazy" decoding="async" src="assets/jose-retrato.webp" alt="José María Basgall" style="width: clamp(96px, 10vw, 124px); height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; border: 0; box-shadow: rgba(0, 0, 0, 0.5) 0px 10px 34px; display: block;">
         <div style="display: flex; flex-direction: column; gap: 9px;">
           <div style="font-family: &quot;Cormorant SC&quot;, serif; font-style: italic; font-weight: 500; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.05; color: rgb(255, 255, 255);">José María Basgall</div>
           <div style="font-family: MuseoModerno, sans-serif; font-weight: 700; font-size: clamp(10px, 0.95vw, 11px); letter-spacing: 0.2em; text-transform: uppercase; color: rgb(60, 231, 225); line-height: 1.6; max-width: 28ch;"><span class="sc-interp">Terapeuta en Biorresonancia y Terapia Frecuencial</span></div>
